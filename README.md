@@ -1,12 +1,14 @@
 # DICOM to JPEG Converter
 
-This repository contains a script to convert DICOM (Digital Imaging and Communications in Medicine) images to JPEG format. It utilizes the `dcmj2pnm` tool to perform the conversion. The script is designed to run on Unix-like systems such as Linux and macOS.
+This repository contains scripts to convert DICOM (Digital Imaging and Communications in Medicine) images to JPEG format. The original Bash script uses `dcmj2pnm` for Unix-like systems. A Windows PowerShell version is also included and uses `dcm2img` with DICOM windowing enabled by default, which produces CT images with proper black/white contrast instead of flat gray output.
 
 ## Requirements
 
 - Unix-like operating system (Linux, macOS)
 - `dcmj2pnm` tool installed (part of the DCMTK package)
 - Bash shell environment
+
+For Windows, see [README-WINDOWS-RU.md](README-WINDOWS-RU.md).
 
 ## Installation
 
